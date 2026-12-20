@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2222校园网_高校高速宽带报装_宿舍WiFi认证指南</title>
+<meta name="description" content="2222校园网官方站：提供高校宿舍高速宽带报装、校园网认证登录、WiFi信号优化、故障报修与套餐对比，助力学生畅快上网。">
+<meta name="keywords" content="2222校园网,高校宽带,宿舍WiFi,校园网认证,校园网报装,校园网故障报修">
+<meta property="og:title" content="2222校园网_高校高速宽带报装_宿舍WiFi认证指南">
+<meta property="og:description" content="2222校园网官方站：高校宿舍高速宽带报装、校园网认证登录、WiFi优化与故障报修一站解决。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.2222xiaoyuanwang.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#14328c;
+  --brand-light:#e8eefc;
+  --accent:#f2a93b;
+  --ink:#151a26;
+  --ink-2:#3d4658;
+  --muted:#6b7590;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,26,38,.08);
+  --shadow-hover:0 14px 34px rgba(31,79,216,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;font-size:.85rem;padding:.5rem 0;
+}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;align-items:center;}
+.topbar strong{color:var(--accent);}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f7df3);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,79,216,.3);
+}
+nav.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:10px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,79,216,.28);text-decoration:none;}
+.btn.ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn.ghost:hover{background:var(--brand-light);color:var(--brand-dark);}
+.btn.small{padding:.4rem .85rem;font-size:.85rem;}
+.btn-row{display:flex;gap:.75rem;flex-wrap:wrap;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 480px at 12% -10%,#dbe5ff 0%,transparent 60%),
+             radial-gradient(900px 420px at 92% 0%,#ffe9c6 0%,transparent 55%),
+             linear-gradient(180deg,#eef3ff,#f6f8fd);
+  padding:3.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero .kicker{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;color:var(--ink);}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{font-size:1.05rem;color:var(--ink-2);max-width:36em;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:20px;box-shadow:0 20px 50px rgba(20,50,140,.18);}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-8px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-dark);
+}
+.hero-badge i{font-style:normal;color:var(--accent);}
+
+/* 通用 section */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4em;
+}
+.section-head p{color:var(--ink-2);}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid.cols-3{grid-template-columns:repeat(3,1fr);}
+.grid.cols-2{grid-template-columns:repeat(2,1fr);}
+.grid.cols-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6d4f7;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4em;}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6em;}
+.card .meta{font-size:.82rem;color:var(--muted);}
+
+/* 套餐对比 */
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.plan{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.6rem;
+  box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.plan:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.plan.featured{border:2px solid var(--brand);}
+.plan .tag{
+  position:absolute;top:-13px;left:1.4rem;background:var(--brand);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;
+}
+.plan h3{margin-top:.4rem;}
+.plan .price{font-size:2rem;font-weight:800;color:var(--brand-dark);line-height:1.1;}
+.plan .price small{font-size:.85rem;font-weight:600;color:var(--muted);}
+.plan ul{margin:1rem 0 1.4rem;display:grid;gap:.45rem;}
+.plan li{font-size:.92rem;color:var(--ink-2);padding-left:1.4rem;position:relative;}
+.plan li::before{
+  content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800;
+}
+.plan .btn-row{margin-top:auto;}
+
+/* 指南/文章列表与筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;position:relative;}
+.search-box input{
+  width:100%;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem;}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.article-card img{aspect-ratio:16/9;object-fit:cover;}
+.article-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.article-card .chip{
+  align-self:flex-start;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.article-card h3{font-size:1.05rem;margin-bottom:.4em;}
+.article-card p{font-size:.9rem;color:var(--ink-2);flex:1;}
+.article-card .foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem;font-size:.82rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:#fff1e0;border-color:var(--accent);color:#a2670a;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 流程时间线 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4f7df3);color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 数据/信任区 */
+.trust-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 65%,#3f6ede);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;box-shadow:0 18px 44px rgba(20,50,140,.25);
+}
+.trust-band h2{color:#fff;}
+.trust-band .grid{grid-template-columns:repeat(4,1fr);}
+.trust-item b{display:block;font-size:1.7rem;color:var(--accent);line-height:1.2;}
+.trust-item span{font-size:.88rem;opacity:.9;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* 双栏内容区 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.split p{color:var(--ink-2);}
+.checklist{display:grid;gap:.6rem;margin:1rem 0;}
+.checklist li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+}
+.checklist li::before{content:"●";color:var(--brand);font-size:.7rem;margin-top:.5rem;}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.2rem;
+  box-shadow:var(--shadow);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{margin-bottom:.4em;}
+.cta .note{font-size:.85rem;color:var(--muted);}
+
+/* 侧栏小卡 */
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);margin-bottom:1rem;}
+.side-card h3{font-size:1.05rem;}
+.side-card p{font-size:.9rem;color:var(--ink-2);}
+.side-card form{display:grid;gap:.6rem;}
+.side-card input[type=text],.side-card input[type=email]{
+  padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.92rem;
+}
+.side-card input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+
+/* 页脚 */
+footer.site{background:#101a33;color:#c3cce0;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7em;}
+footer.site a{color:#c3cce0;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site li{margin-bottom:.35rem;}
+.footer-about p{font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.82rem;color:#8e9bb8;
+}
+
+/* 浮动工具 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(31,79,216,.35);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a33;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid.cols-3,.article-grid,.plans-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .trust-band .grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(21,26,38,.12);display:none;padding:.6rem .9rem 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .9rem;font-size:1rem;}
+  .nav-wrap{position:relative;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .grid.cols-3,.grid.cols-2,.grid.cols-4,.article-grid,.plans-grid,.steps{grid-template-columns:1fr;}
+  .trust-band{padding:1.8rem 1.2rem;}
+  .trust-band .grid{grid-template-columns:1fr 1fr;}
+  section{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"2222校园网",
+  "description":"面向高校学生与教工家庭的校园网宽带服务品牌，提供宿舍高速宽带报装、网络认证、WiFi优化与故障报修。",
+  "areaServed":"中国大陆高校校园",
+  "url":"https://www.2222xiaoyuanwang.example/",
+  "logo":"https://www.2222xiaoyuanwang.example/logo.png",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-222-2222",
+    "contactType":"客户服务",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"2222校园网",
+  "url":"https://www.2222xiaoyuanwang.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.2222xiaoyuanwang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>2222校园网 · 2026 冬季学期宽带办理已开放，<strong>学生专属资费</strong>同步上线</span>
+    <span>7×24 小时网络支持热线：400-222-2222</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="2222校园网首页">
+      <span class="logo-mark" aria-hidden="true">22</span>
+      <span>2222校园网</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#plans">套餐对比</a></li>
+        <li><a href="#guide">认证指南</a></li>
+        <li><a href="#guide-articles">校园资讯</a></li>
+        <li><a href="#service">故障报修</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <a class="btn small" href="#plans">在线报装</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">高校宿舍高速宽带 · 2222校园网官方入口</span>
+        <h1 id="heroTitle">2222校园网，让每一间宿舍都<em>连得上、跑得快</em></h1>
+        <p class="lead">2222校园网深耕高校校园通信场景，提供从宿舍宽带报装、校园网认证登录、WiFi 信号优化到故障报修的全流程服务。无论是楼栋角落的信号盲区，还是开学季爆发式的上网需求，2222校园网都能以稳定线路与快速响应，陪你度过每一个赶稿的深夜与联网开黑的周末。</p>
+        <div class="btn-row">
+          <a class="btn" href="#plans">查看套餐与资费</a>
+          <a class="btn ghost" href="#service">提交故障报修</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1200+</b><span>覆盖高校宿舍楼栋</span></div>
+          <div class="stat"><b>99.2%</b><span>月度线路稳定率</span></div>
+          <div class="stat"><b>18 分钟</b><span>平均报修响应时长</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="高校学生在宿舍内使用笔记本电脑接入2222校园网高速宽带" loading="eager" width="1200" height="800">
+        <div class="hero-badge"><i>●</i> 当前在线报装人数 382</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务能力 -->
+  <section aria-labelledby="capTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">CORE SERVICE</div>
+        <h2 id="capTitle">2222校园网提供哪些校园上网服务</h2>
+        <p>以宿舍为最小服务单元，2222校园网将报装、认证、优化与维护拆解为四类核心能力，让同学少跑腿、少等待，把时间留给课程、社团和生活。</p>
+      </div>
+      <div class="grid cols-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>宿舍宽带报装</h3>
+          <p>线上提交申请，宿管与楼栋工程师协同上门，多数宿舍当日完成光猫与路由器的安装调试。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔐</div>
+          <h3>统一身份认证</h3>
+          <p>支持学号口令、绑定终端与手机验证码等多种登录方式，解决 2222校园网认证反复掉线的问题。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📶</div>
+          <h3>WiFi 信号优化</h3>
+          <p>针对上下铺、阳台、水泥隔墙等典型宿舍结构，给出信道与摆放建议，显著改善信号覆盖。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛠</div>
+          <h3>故障快速报修</h3>
+          <p>在线登记故障现象，系统自动派单，工程师上门或远程协助，处理进度全程可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 套餐对比 -->
+  <section class="alt-bg" id="plans" aria-labelledby="planTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">PACKAGE</div>
+        <h2 id="planTitle">2222校园网套餐与资费对比</h2>
+        <p>不同作息与使用习惯，对带宽和终端的需要并不相同。以下套餐按宿舍常见场景设计，价格与权益随学期更新，具体以页面当期公示为准。</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan">
+          <h3>轻量畅联版</h3>
+          <p class="price">29<small> 元 / 月</small></p>
+          <ul>
+            <li>下行带宽 200Mbps</li>
+            <li>支持 2 台终端同时在线</li>
+            <li>校园网认证不限次登录</li>
+            <li>基础 WiFi 信号检测一次</li>
+          </ul>
+          <div class="btn-row"><a class="btn ghost" href="#contact">咨询此套餐</a></div>
+        </article>
+        <article class="plan featured">
+          <span class="tag">宿舍人气之选</span>
+          <h3>宿舍畅享版</h3>
+          <p class="price">45<small> 元 / 月</small></p>
+          <ul>
+            <li>下行带宽 500Mbps</li>
+            <li>支持 5 台终端同时在线</li>
+            <li>晚间高峰优先调度线路</li>
+            <li>每学期 2 次免费上门排查</li>
+            <li>赠送宿舍 WiFi 信道优化方案</li>
+          </ul>
+          <div class="btn-row">
+            <button class="btn" type="button" data-plan="宿舍畅享版">立即在线报装</button>
+          </div>
+        </article>
+        <article class="plan">
+          <h3>学习创作 Pro</h3>
+          <p class="price">69<small> 元 / 月</small></p>
+          <ul>
+            <li>下行带宽 1000Mbps</li>
+            <li>支持 8 台终端同时在线</li>
+            <li>上行带宽增强，适合直播与上传</li>
+            <li>专属工程师一对一排查</li>
+            <li>优先安排报修上门时段</li>
+          </ul>
+          <div class="btn-row"><a class="btn ghost" href="#contact">咨询此套餐</a></div>
+        </article>
+      </div>
+      <p class="result-note" style="margin-top:1.2rem;">提示：套餐价格含校园网基础服务费，不含自购路由器等终端设备；毕业季与寒暑假可申请短期套餐，避免空置浪费。</p>
+    </div>
+  </section>
+
+  <!-- 认证指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <div class="eyebrow">CONNECT GUIDE</div>
+          <h2 id="guideTitle">2222校园网认证登录与快速上手</h2>
+          <p>第一次接入 2222校园网的同学，常会遇到认证页面打不开、口令反复失效、设备被限制等问题。掌握下面四个步骤，可以覆盖九成以上的初次联网场景。</p>
+        </div>
+        <p>连接宿舍内标注为「2222校园网」的无线信号，或在有线接口插入网线后，浏览器会自动跳转到认证门户。如果页面没有自动弹出，可手动访问门户地址并重新触发认证。登录时建议使用学号 + 校园网密码的组合方式，首次登录后记得修改初始口令，避免同楼栋口令泄露带来的挤占问题。</p>
+        <p>认证成功后若出现频繁掉线，先确认终端是否开启了多网络自动切换，再检查路由器是否为桥接模式。2222校园网建议宿舍使用统一出口的路由方案，避免手机热点与宿舍宽带同时抢占认证会话。</p>
+        <ul class="checklist">
+          <li>确认路由器与光猫之间使用网线连接，而不是反复插拔无线中继。</li>
+          <li>认证失败时先退出其他已登录设备，避免超出套餐终端上限。</li>
+          <li>更换手机或笔记本后，在个人中心解绑旧设备再重新认证。</li>
+          <li>晚间高峰速度下降，优先排查宿舍内的 2.4G 信道拥堵情况。</li>
+        </ul>
+      </div>
+      <aside>
+        <div class="side-card">
+          <h3>报装进度查询</h3>
+          <p>输入宿舍楼栋与学号后四位，查看当前工单状态与预计上门时间。</p>
+          <form id="trackForm">
+            <input type="text" id="trackInput" placeholder="例如：东区3号楼 1024" aria-label="输入宿舍楼栋与房号">
+            <button class="btn" type="submit">查询进度</button>
+          </form>
+          <p class="meta" style="font-size:.82rem;color:var(--muted);margin:.8rem 0 0;" id="trackResult" aria-live="polite"></p>
+        </div>
+        <div class="side-card">
+          <h3>2026 冬季服务提醒</h3>
+          <p>期末与寒假临近，2222校园网提醒同学：离校前可申请假期保号，返校前三天提交复通申请，可减少开学首日排队等待的时间。</p>
+        </div>
+        <div class="side-card">
+          <h3>联系方式</h3>
+          <p>客服热线：400-222-2222<br>校园服务站：各校区图书馆一层通信服务台<br>服务时间：每日 08:00 — 22:30</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 校园资讯/文章筛选 -->
+  <section class="alt-bg" id="guide-articles" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">CAMPUS NEWS</div>
+        <h2 id="newsTitle">2222校园网资讯与使用攻略</h2>
+        <p>从开学季报装提醒到宿舍网络实测，2222校园网持续整理与校园上网相关的实用内容，帮助同学把网络问题解决在打开页面的三分钟里。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索攻略、认证、WiFi 等关键词" aria-label="搜索校园网资讯">
+        </div>
+        <div class="tags" id="tagFilters" role="group" aria-label="资讯分类筛选">
+          <button class="tag-btn active" type="button" data-tag="全部">全部</button>
+          <button class="tag-btn" type="button" data-tag="报装">报装</button>
+          <button class="tag-btn" type="button" data-tag="认证">认证</button>
+          <button class="tag-btn" type="button" data-tag="WiFi">WiFi</button>
+          <button class="tag-btn" type="button" data-tag="报修">报修</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条内容，点击标签或输入关键词进行筛选。</p>
+
+      <div class="article-grid" id="articleGrid">
+
+        <article class="article-card" data-tag="报装" data-title="开学季宿舍宽带报装全流程拆解">
+          <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=800&q=80" alt="宿舍桌面上的路由器与笔记本电脑，正在完成2222校园网宽带报装" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">报装</span>
+            <h3>开学季宿舍宽带报装全流程拆解</h3>
+            <p>从线上提交资料到工程师上门，2222校园网把报装拆成四步。提前准备好学号与宿舍信息，通常当天就能完成开通。</p>
+            <div class="foot">
+              <span>2026-08-26</span>
+              <button class="like-btn" type="button" data-likes="128">👍 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="认证" data-title="校园网认证反复掉线的五个原因">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="学生在宿舍使用手机与电脑同时进行2222校园网认证登录" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">认证</span>
+            <h3>校园网认证反复掉线的五个原因</h3>
+            <p>多设备抢占认证会话、路由器模式错误、口令被他人使用……逐条排查，能把大部分掉线问题定位在宿舍内部。</p>
+            <div class="foot">
+              <span>2026-09-14</span>
+              <button class="like-btn" type="button" data-likes="96">👍 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="WiFi" data-title="宿舍WiFi信号盲区优化实操">
+          <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=800&q=80" alt="宿舍走廊尽头的无线信号检测，展示2222校园网WiFi覆盖优化" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">WiFi</span>
+            <h3>宿舍 WiFi 信号盲区优化实操</h3>
+            <p>路由器别塞进铁皮柜，也别压在书本下面。调整摆放高度与信道，上下铺之间的速率差距可以明显缩小。</p>
+            <div class="foot">
+              <span>2026-10-08</span>
+              <button class="like-btn" type="button" data-likes="74">👍 <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="报修" data-title="夜间断网如何自助排查再报修">
+          <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=800&q=80" alt="学生在夜间使用笔记本电脑检查2222校园网连接状态" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">报修</span>
+            <h3>夜间断网如何自助排查再报修</h3>
+            <p>先看光猫指示灯，再看认证门户能否打开。把现象描述清楚，2222校园网的工程师远程处理会快很多。</p>
+            <div class="foot">
+              <span>2026-11-02</span>
+              <button class="like-btn" type="button" data-likes="58">👍 <span>58</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="WiFi" data-title="期末复习期的网速分配建议">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="期末复习时的自习室场景，展示2222校园网带宽分配建议" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">WiFi</span>
+            <h3>期末复习期的网速分配建议</h3>
+            <p>视频与下载最容易抢走带宽。把大流量任务安排到深夜或清晨，白天的在线课程与资料查阅会顺畅得多。</p>
+            <div class="foot">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" data-likes="41">👍 <span>41</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="报装" data-title="毕业生宽带退网与设备归还说明">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="高校毕业生整理行李并办理2222校园网宽带退网手续" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="chip">报装</span>
+            <h3>毕业生宽带退网与设备归还说明</h3>
+            <p>退网前确认账号无欠费、设备齐全，按流程归还光猫与配件即可，避免影响后续校园服务信用记录。</p>
+            <div class="foot">
+              <span>2026-12-01</span>
+              <button class="like-btn" type="button" data-likes="33">👍 <span>33</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务流程与信任区 -->
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">WORKFLOW</div>
+        <h2 id="serviceTitle">故障报修与上门服务流程</h2>
+        <p>2222校园网把报修流程标准化，让每一次故障都有明确的责任人与时间节点。你也可以在下方填写报修信息，我们会按提交顺序安排处理。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>在线登记</h3>
+          <p>描述故障现象、宿舍位置与联系方式，系统自动生成工单编号。</p>
+        </div>
+        <div class="step">
+          <h3>远程初判</h3>
+          <p>客服先通过远程方式确认是否为认证或路由设置问题，多数可即时解决。</p>
+        </div>
+        <div class="step">
+          <h3>上门排查</h3>
+          <p>需要现场处理的工单，由楼栋工程师在约定时段携带工具上门检修。</p>
+        </div>
+        <div class="step">
+          <h3>回访确认</h3>
+          <p>处理完成后进行回访，记录问题原因与改进建议，便于后续优化线路。</p>
+        </div>
+      </div>
+
+      <div class="trust-band" style="margin-top:2rem;">
+        <h2>为什么同学选择 2222校园网</h2>
+        <div class="grid">
+          <div class="trust-item"><b>24h</b><span>线上客服持续响应</span></div>
+          <div class="trust-item"><b>3 步</b><span>平均远程问题解决步骤</span></div>
+          <div class="trust-item"><b>0 押金</b><span>设备租赁免押金方案</span></div>
+          <div class="trust-item"><b>100%</b><span>报修工单可追溯</span></div>
+        </div>
+        <p style="margin:1.4rem 0 0;opacity:.92;">从第一台电脑接入宿舍网络开始，2222校园网就希望成为可信赖的基础设施伙伴。我们不只卖带宽，更在意你在走廊尽头、阳台边缘、考试周深夜里的每一次连接体验。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容延伸 -->
+  <section class="alt-bg" aria-labelledby="detailTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <div class="eyebrow">DETAIL</div>
+          <h2 id="detailTitle">校园网使用的三个常见误区</h2>
+        </div>
+        <p>很多同学以为网速慢一定是线路问题，其实宿舍内的设备摆放、终端数量与后台程序，往往对体验影响更大。2222校园网在长期的一线服务中发现，超过六成的「网速投诉」最后都被定位为内部配置问题。</p>
+        <p>第一个误区是把路由器放在靠近外墙的窗台。看似信号发散更远，实际却让大部分功率消耗在墙体反射上，宿舍内部反而变弱。第二个误区是无限叠加中继设备，多个无线中继彼此干扰，认证会话也会被反复切换。第三个误区是忽视终端后台更新，笔记本电脑的系统更新会在你不知情时占用大量上行带宽。</p>
+        <p>针对这些问题，2222校园网在报装时会同步提供一份宿舍网络体检清单：包括设备数量统计、信道占用检测、路由器摆放建议与高峰时段提示。同学也可以主动联系服务站，申请一次免费的线路体检，让宿舍网络在学期开始前就整理妥当。</p>
+      </div>
+      <aside>
+        <div class="side-card">
+          <h3>你可能正在寻找</h3>
+          <ul style="display:grid;gap:.5rem;">
+            <li><a href="#plans">→ 宿舍宽带上限是多少？</a></li>
+            <li><a href="#guide">→ 认证门户打不开怎么办？</a></li>
+            <li><a href="#service">→ 报修多久能上门？</a></li>
+            <li><a href="#faq">→ 假期停机与复通规则</a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>分享本页</h3>
+          <p>把 2222校园网的使用攻略分享给室友，让整个宿舍的上网体验一起提升。</p>
+          <div class="btn-row">
+            <button class="btn small" type="button" id="shareBtn">复制页面链接</button>
+            <button class="btn small ghost" type="button" id="favoriteBtn">收藏本页</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">2222校园网常见问题解答</h2>
+        <p>以下问题来自校园服务站的真实咨询记录，若仍未解决，可通过页面底部联系方式进一步沟通。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">2222校园网怎么办理宽带报装？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在本页面选择合适套餐并提交宿舍信息，或在校园服务站现场登记。提交后系统会分配工单，工程师会联系你确认上门时间，通常当日可完成开通与调试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">认证时提示账号已被占用怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这通常意味着同一账号在其他设备上仍保持登录状态。请先在其他设备上退出认证，再在目标设备重新登录；若无法退出，可联系客服远程强制下线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宿舍 WiFi 信号差，能预约上门优化吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。建议先通过报修入口提交「信号差」类工单，工程师会先远程指导摆放与信道设置，必要时安排上门检测，并给出适合该宿舍结构的路由器位置建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">寒暑假期间不用网络，费用怎么算？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>2222校园网提供假期保号与短期套餐方案。离校前提交保号申请，可按较低标准保留账号；返校前提交复通申请，即可缩短等待时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">设备租赁需要押金吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前 2222校园网对在校学生提供免押金设备租赁，退网时按流程归还光猫与配件即可。如有损坏，按实际维修成本结算。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">现在开始办理你的 2222校园网宽带</h2>
+          <p>填写基础信息，校园服务站会尽快与你联系，确认宿舍位置、所需套餐与上门时间。如遇紧急网络故障，请直接拨打热线，我们会优先处理。</p>
+          <div class="btn-row">
+            <button class="btn" type="button" id="applyBtn">提交报装意向</button>
+            <a class="btn ghost" href="tel:4002222222">拨打 400-222-2222</a>
+          </div>
+          <p class="note">服务时间：每日 08:00 — 22:30，紧急故障 7×24 小时受理。</p>
+        </div>
+        <div>
+          <div class="side-card" style="margin:0;">
+            <h3>校园服务站</h3>
+            <p>东校区：图书馆一层通信服务台<br>西校区：学生活动中心一层 108<br>南校区：宿舍区二号楼旁服务亭</p>
+            <p style="margin:0;font-size:.85rem;color:var(--muted);">最新版本更新：2026 年 12 月 3 日</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>2222校园网</h4>
+        <p>面向高校宿舍与校园生活场景的网络服务品牌，专注校园宽带报装、认证登录、WiFi 优化与故障报修，让每一次连接都稳定可靠。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#plans">套餐对比</a></li>
+          <li><a href="#guide">认证指南</a></li>
+          <li><a href="#service">故障报修</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>校园资讯</h4>
+        <ul>
+          <li><a href="#guide-articles">报装攻略</a></li>
+          <li><a href="#guide-articles">认证排障</a></li>
+          <li><a href="#guide-articles">WiFi 优化</a></li>
+          <li><a href="#guide-articles">离校退网</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li>热线：400-222-2222</li>
+          <li>邮箱：service@2222xiaoyuanwang.example</li>
+          <li>校园服务站：图书馆一层</li>
+          <li>服务时间：08:00 — 22:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 2222校园网 版权所有</span>
+      <span>页面内容仅供校园网络服务参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections = navLinks.map(function (a) {
+    var id = a.getAttribute("href").slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  function highlightNav() {
+    var scrollY = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function (sec) {
+      if (sec.offsetTop <= scrollY) current = sec;
+    });
+    navLinks.forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("href") === "#" + current.id);
+    });
+  }
+  window.addEventListener("scroll", highlightNav, { passive: true });
+  highlightNav();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 资讯筛选与搜索 ---------- */
+  var searchInput = document.getElementById("searchInput");
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll("#tagFilters .tag-btn"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#articleGrid .article-card"));
+  var resultNote = document.getElementById("resultNote");
+  var grid = document.getElementById("articleGrid");
+  var currentTag = "全部";
+
+  var emptyTip = document.createElement("div");
+  emptyTip.className = "empty-tip";
+  emptyTip.textContent = "没有找到匹配的校园网资讯，试试切换标签或更换关键词。";
+  emptyTip.style.display = "none";
+  grid.appendChild(emptyTip);
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tag = card.getAttribute("data-tag");
+      var text = card.getAttribute("data-title").toLowerCase() + " " + card.textContent.toLowerCase();
+      var okTag = currentTag === "全部" || tag === currentTag;
+      var okKw = kw === "" || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? "block" : "none";
+    resultNote.textContent = "共 " + visible + " 条内容" + (currentTag !== "全部" ? " · 分类：" + currentTag : "") + (kw ? " · 关键词：" + searchInput.value.trim() : "");
+  }
+
+  tagButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      tagButtons.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      currentTag = btn.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll(".like-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var liked = btn.classList.toggle("liked");
+      var countEl = btn.querySelector("span");
+      var base = parseInt(btn.getAttribute("data-likes"), 10);
+      countEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function () {
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* ---------- 收藏、复制链接 ---------- */
+  var favoriteBtn = document.getElementById("favoriteBtn");
+  favoriteBtn.addEventListener("click", function () {
+    var on = favoriteBtn.classList.toggle("ghost");
+    favoriteBtn.textContent = on ? "已收藏本页" : "收藏本页";
+    showToast(on ? "已加入收藏，方便下次查看" : "已取消收藏");
+  });
+
+  var shareBtn = document.getElementById("shareBtn");
+  shareBtn.addEventListener("click", function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("页面链接已复制，可分享给室友");
+      }).catch(function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      showToast("当前浏览器不支持自动复制，请手动复制地址栏链接");
+    }
+  });
+
+  /* ---------- 报装进度查询 ---------- */
+  var trackForm = document.getElementById("trackForm");
+  var trackInput = document.getElementById("trackInput");
+  var trackResult = document.getElementById("trackResult");
+  trackForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var val = trackInput.value.trim();
+    if (val.length < 2) {
+      trackResult.textContent = "请填写宿舍楼栋与房号，例如：东区3号楼 1024。";
+      return;
+    }
+    trackResult.textContent = "已查询：" + val + " · 工单状态：已受理，预计 2 小时内安排工程师联系（演示数据）。";
+  });
+
+  /* ---------- 报装按钮 ---------- */
+  document.querySelectorAll("[data-plan]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      showToast("已选择「" + btn.getAttribute("data-plan") + "」，请填写宿舍信息以完成报装");
+      var target = document.getElementById("contact");
+      if (target) target.scrollIntoView({ behavior: "smooth" });
+    });
+  });
+
+  var applyBtn = document.getElementById("applyBtn");
+  applyBtn.addEventListener("click", function () {
+    showToast("报装意向已提交，校园服务站将尽快与你联系");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function () {
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
